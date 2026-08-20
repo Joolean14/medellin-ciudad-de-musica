@@ -276,28 +276,28 @@ body { top: 0 !important; }
 .section--partners .section__title,
 .section--partners .prose { color: #ffffff; }
 
+/* Cuatro aliados: fila centrada con separacion pareja, en vez de repartir los bordes */
 .partners {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
-	justify-content: space-around;
+	justify-content: center;
+	gap: 30px 5vw;
 	width: 100%;
 	max-width: var(--ancho-aliados);
 	margin: 0 auto;
-	padding: 20px 0;
+	padding: 30px 5%;
 }
 
 .partners__item {
-	padding: 15px 2vw;
 	backface-visibility: hidden;
 }
 
-.partners__item img { height: 8vw; width: auto; }
+.partners__item img { height: 9vw; max-height: 130px; width: auto; }
 
 /* Cada logo llega en un color distinto: estos filtros los unifican en blanco/gris */
 .partners__item--invert { filter: invert(100%); }
 .partners__item--grey   { filter: saturate(0%) brightness(200%) contrast(0%) invert(60%); }
-.partners__item--bright { filter: saturate(0%) brightness(200%); }
 
 /* =========================================================
    Playlist de Spotify
@@ -461,6 +461,17 @@ body { top: 0 !important; }
 
 	.hero { min-height: 380px; }
 	.parallax { padding: 40vw 0; }
-	.partners { width: 100%; }
+
+	/* Los cuatro aliados en cuadricula 2x2: en una fila corrida quedaba uno huérfano */
+	.partners { width: 100%; gap: 30px 0; }
+
+	.partners__item {
+		display: flex;
+		flex: 0 0 50%;
+		justify-content: center;
+	}
+
+	.partners__item img { height: 60px; }
+
 	.whatsapp__box { width: calc(100vw - 40px); max-width: 280px; }
 }
