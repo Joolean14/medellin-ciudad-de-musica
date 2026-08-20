@@ -343,6 +343,8 @@ body { top: 0 !important; }
 
 .whatsapp__button:hover { transform: scale(1.06); }
 
+.whatsapp__icon { display: block; }
+
 .whatsapp__badge {
 	position: absolute;
 	top: -4px;
