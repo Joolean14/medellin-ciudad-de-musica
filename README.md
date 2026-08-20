@@ -27,7 +27,7 @@ y abrir <http://localhost:8000>.
 
 El sitio no depende de ningún servidor propio. Lo único que carga desde fuera:
 
-- Google Fonts (`Annie Use Your Telescope`, `Poppins`, `Lato`)
+- Google Fonts (`Roboto`)
 - Embed de la playlist de Spotify
 - Widget de traducción de Google
 - Enlaces a WhatsApp y a los sitios de los aliados
