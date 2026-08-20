@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Inicio - Medellín Ciudad de Música</title>
+	<meta name="description" content="Medellín Ciudad de Música: los mejores parches musicales de la ciudad.">
+
+	<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32">
+	<link rel="icon" href="assets/img/favicon-192.png" sizes="192x192">
+	<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Poppins:wght@100;300;400;700&display=swap">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== Cabecera ===== -->
+<header class="site-header">
+	<div class="site-header__inner">
+		<a class="site-header__logo" href="./">
+			<img src="assets/img/logo-mcm.webp"
+			     srcset="assets/img/logo-mcm-300.webp 300w, assets/img/logo-mcm.webp 359w"
+			     sizes="(max-width: 359px) 100vw, 359px"
+			     width="359" height="170" alt="Medellín Ciudad de Música">
+		</a>
+
+		<nav class="site-nav" id="site-nav">
+			<ul class="site-nav__list">
+				<li><a class="is-current" href="./" aria-current="page">Inicio</a></li>
+			</ul>
+		</nav>
+
+		<!-- El widget de Google Translate se monta aqui desde main.js -->
+		<div class="lang-switcher" id="google_translate_element"></div>
+
+		<button class="nav-toggle" id="nav-toggle" type="button"
+		        aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
+			<span class="nav-toggle__bars"></span>
+		</button>
+	</div>
+</header>
+
+<main>
+
+	<!-- ===== Hero con video de fondo ===== -->
+	<section class="hero">
+		<video class="hero__video" autoplay loop muted playsinline poster="assets/img/bg-header.webp">
+			<source src="assets/video/hero.mp4" type="video/mp4">
+		</video>
+	</section>
+
+	<!-- ===== Somos Medellín Ciudad de Música ===== -->
+	<section class="section section--about">
+		<div class="container">
+			<h2 class="section__title">Somos Medellín Ciudad de Música</h2>
+
+			<div class="prose prose--center">
+				<p><strong>¡Nos encanta compartir los mejores parches musicales de la ciudad!</strong></p>
+				<p>¡Hola, amante de la música!</p>
+				<p class="text-justify">Te cuento que en Medellín Ciudad de Música, soñamos con convertir
+					nuestra hermosa ciudad en el epicentro musical de Latinoamérica. Queremos que Medellín
+					sea reconocida no solo por ser tan agradable y tener gente super amable, sino también
+					por su talento en la música.</p>
+				<p class="text-justify">Ey, y si eres proveedor de eventos relacionados con la música, te
+					invitamos a que seas parte de nuestra comunidad musical 👇</p>
+			</div>
+
+			<p class="button-wrap">
+				<a class="button" href="https://web.whatsapp.com/send?phone=573002075901" target="_blank" rel="noopener">
+					¡Únete a nuestra comunidad de parches musicales!
+				</a>
+			</p>
+		</div>
+	</section>
+
+	<!-- ===== ¿Sabes qué tipo de fan eres? ===== -->
+	<section class="fan-type">
+		<div class="fan-type__text">
+			<h2 class="section__title">¿Sabes que tipo de fan eres?</h2>
+			<p class="text-justify">¡Medellín Ciudad de Música te ha preparado una encuesta de clasificación
+				musical! 🕺 💃 👂 Según tus gustos, podrías ser <b>Dolce</b> amante de la música suave, un
+				<b>Resonante</b> potente con los bajos, un <b>Místico/a</b> etéreo, un <b>Fama</b> super
+				comercial, un alegre <b>Solaz</b>, un <b>Latente</b> bien alterno o un <b>Sintetizado</b>
+				fanático de la música electrónica. 🎧✨ ¡Participa aquí y descubre tu grupo perfecto, junto
+				con nuestras recomendaciones locales especialmente para ti!</p>
+
+			<p class="button-wrap">
+				<a class="button" href="#">Haz el test ya</a>
+			</p>
+		</div>
+		<div class="fan-type__image" role="img" aria-label="Fan escuchando música con audífonos"></div>
+	</section>
+
+	<!-- ===== Franja parallax ===== -->
+	<section class="parallax" role="img" aria-label="Público en un concierto"></section>
+
+	<!-- ===== Venues ===== -->
+	<section class="section section--venues">
+		<div class="container">
+			<h2 class="section__title">Conoce nuestros venues</h2>
+			<div class="prose prose--center">
+				<p class="text-justify">¡Las propuestas innovadoras en el Área de economía naranja se están
+					tomando la ciudad! Déjate sorprender por los lugares anfitriones de parches musicales
+					que tenemos en nuestra base de datos y su diversidad sonora, porque hay para todos los
+					gustos. ¡Sumergite pues en la magia de Medellín Ciudad de Música!</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- ===== Parches musicales ===== -->
+	<section class="section">
+		<div class="container">
+			<h2 class="section__title">Parches musicales inolvidables</h2>
+			<div class="prose prose--center">
+				<p>¡Recuerda con nosotros las mejores experiencias musicales vividas en Medellín👇!</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- ===== Grupo empresarial ===== -->
+	<section class="section section--partners" id="grupo-empresarial">
+		<div class="container">
+			<h2 class="section__title">Grupo empresarial Medellín ciudad de Música</h2>
+			<div class="prose prose--center">
+				<p>Somos un Grupo empresarial compuesto por aliados que trabajan por seguir consolidando
+					el ecosistema musical de la ciudad🤩</p>
+			</div>
+		</div>
+
+		<div class="partners">
+			<a class="partners__item partners__item--invert" href="https://carboneroeditora.com/" target="_blank" rel="noopener">
+				<img src="assets/img/aliado-carbonero-editora.webp" width="132" height="170" loading="lazy" alt="Carbonero Editora">
+			</a>
+			<a class="partners__item partners__item--invert" href="https://lamusica.fm/" target="_blank" rel="noopener">
+				<img src="assets/img/aliado-la-musica-fm.webp" width="161" height="170" loading="lazy" alt="LaMúsica.fm">
+			</a>
+			<a class="partners__item partners__item--invert" href="https://musicpass.live/" target="_blank" rel="noopener">
+				<img src="assets/img/aliado-music-pass-live.webp"
+				     srcset="assets/img/aliado-music-pass-live-400.webp 400w, assets/img/aliado-music-pass-live.webp 480w"
+				     sizes="(max-width: 480px) 100vw, 480px"
+				     width="480" height="340" loading="lazy" alt="Music Pass Live">
+			</a>
+			<a class="partners__item partners__item--invert" href="https://jardindeaudiencias.com" target="_blank" rel="noopener">
+				<img src="assets/img/aliado-jardin-audiencias.webp" width="141" height="170" loading="lazy" alt="Jardín de Audiencias">
+			</a>
+			<a class="partners__item partners__item--grey" href="./">
+				<img src="assets/img/logo-mcm.webp"
+				     srcset="assets/img/logo-mcm-300.webp 300w, assets/img/logo-mcm.webp 359w"
+				     sizes="(max-width: 359px) 100vw, 359px"
+				     width="359" height="170" loading="lazy" alt="Medellín Ciudad de Música">
+			</a>
+			<a class="partners__item partners__item--bright" href="https://escuchaconelalma.com/" target="_blank" rel="noopener">
+				<img src="assets/img/aliado-escucha-con-el-alma.webp"
+				     srcset="assets/img/aliado-escucha-con-el-alma-480.webp 480w, assets/img/aliado-escucha-con-el-alma.webp 830w"
+				     sizes="(max-width: 480px) 480px, 830px"
+				     width="830" height="961" loading="lazy" alt="Escucha con el Alma">
+			</a>
+		</div>
+	</section>
+
+	<!-- ===== Playlist ===== -->
+	<section class="section section--playlist">
+		<iframe class="playlist" title="Playlist de Medellín Ciudad de Música en Spotify"
+		        src="https://open.spotify.com/embed/playlist/4N7pGUaowfFMEV5zzudxEI?utm_source=generator"
+		        width="100%" height="400" frameborder="0" loading="lazy" allowfullscreen
+		        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+	</section>
+
+</main>
+
+<footer class="site-footer"></footer>
+
+<!-- ===== Boton flotante de WhatsApp ===== -->
+<div class="whatsapp" id="whatsapp">
+	<div class="whatsapp__box" id="whatsapp-box" hidden>
+		<div class="whatsapp__header">
+			<span>Medellín Ciudad de Música</span>
+			<button class="whatsapp__close" id="whatsapp-close" type="button" title="Cerrar" aria-label="Cerrar chat">&times;</button>
+		</div>
+		<div class="whatsapp__body">
+			<p class="whatsapp__message">Hola. Bienvenido a Medellín Ciudad de Música. ¿En qué podemos ayudarte?</p>
+			<a class="whatsapp__cta" id="whatsapp-cta" href="https://wa.me/573002075901" target="_blank" rel="noopener">Abrir chat</a>
+		</div>
+	</div>
+
+	<button class="whatsapp__button" id="whatsapp-button" type="button" aria-label="Abrir chat de WhatsApp">
+		<svg viewBox="0 0 400 400" width="34" height="34" fill="none" stroke="currentColor"
+		     stroke-linecap="round" stroke-width="33" aria-hidden="true">
+			<path d="M318.087 318.087c-52.982 52.982-132.708 62.922-195.725 29.82l-80.449 10.18 10.358-80.112C18.956 214.905 28.836 134.99 81.913 81.913c65.218-65.217 170.956-65.217 236.174 0 42.661 42.661 57.416 102.661 44.265 157.316"/>
+			<path d="M168.83 200.504H79.218L33.04 44.284a1 1 0 0 1 1.386-1.188L365.083 199.04a1 1 0 0 1 .003 1.808L34.432 357.903a1 1 0 0 1-1.388-1.187l29.42-99.427"/>
+		</svg>
+		<span class="whatsapp__badge">1</span>
+	</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
